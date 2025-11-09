@@ -1,0 +1,129 @@
+@import url("default.css");
+@import url("fonts.css");
+
+body{
+    font-family: "IBM";
+    background-color: #162831;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+} 
+
+.flex-between{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+body, input, a{
+    color: white;
+}
+
+h1{
+    font-size: 64px;
+}
+h2{
+    font-size: 42px;
+}
+h3{
+    font-size: 24px;  
+}
+h4{
+    font-size: 21px; 
+}
+h5{
+    font-size: 18px;
+}
+.btn{
+    padding: 8px 16px;
+    background-color:#018ABE;
+    border-radius: 4px;
+    transition: 300ms;
+    font-size: 14px;
+    font-weight: 600;
+}
+.btn.reverse{
+    background-color: white;
+    color: #018ABE;
+}
+.btn:hover{
+    filter: brightness(90%);
+}
+/* HEADER STYLES */
+header{
+    padding: 32px 0;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background-color: #162831;
+}
+header nav{
+    gap: 32px;
+}
+nav a{
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: 300ms;
+}
+nav a:hover{
+    background-color: rgba(255,255,255, 0.2);
+}
+
+/* SECTION BANNER */
+
+.banner{
+    aspect-ratio: 2 / 1;
+    background-image: url("../img/swim.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 12px;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.banner h1, .banner .flex-between{
+    width: 50%;
+    text-align: center;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 44px;
+    margin-bottom: 80px;
+}
+section.container{
+    margin-bottom: 120px;
+}
+.cards .col{
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.cards .col .card{
+    background-image: url("../img/swim.png");
+    aspect-ratio: 4.2 / 2.6;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 12px;
+    display: flex;
+    align-items: flex-end;
+
+}
+.cards .col:first-child .card{
+    aspect-ratio: 4.2 / 5.4;
+}
+.cards .flex-between{
+    align-items: stretch;
+}
+.cards .card .h3{
+    padding: 0 32px 32px;
+}
+
